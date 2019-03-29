@@ -1,2 +1,0 @@
-[Trip Around Major Cities in Ghana](file:///C:/Users/Anthony%20Ayebiahwe/Desktop/cpln692-week9/Assignment%239/Major%20Cities1.html)
-[Video Tour Ghana](file:///C:/Users/Anthony%20Ayebiahwe/Desktop/cpln692-week9/Assignment%239/Video.html)
